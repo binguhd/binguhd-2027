@@ -1,0 +1,14 @@
+# Fond d'écran quotidien Bing - UHD - fr-FR - 2026
+
+> Dernière mise à jour：2026-12-07 23:51:38 UTC
+
+| Date | Titre | Droits d'auteur | Vignette |
+| :---: | :---: | :---: | :---: |
+| 2026-12-08 | Danse des aurores boréales | Forêt sous les aurores boréales, Levi, Laponie, Finlande  (© Roberto Moiola/Getty Images) | [![Danse des aurores boréales](https://cdn.jsdelivr.net/gh/binguhd/binguhd-2026@main/bing-320-fr-FR-2026/20261208_320_fr-FR.jpg)](https://www.bing.com/th?id=OHR.LaplandTree_FR-FR7446657806_UHD.jpg) |
+| 2026-12-07 | Reflet de la beauté | Lac Moraine, Parc national de Banff, Canada (© sara_winter/Getty Images) | [![Reflet de la beauté](https://cdn.jsdelivr.net/gh/binguhd/binguhd-2026@main/bing-320-fr-FR-2026/20261207_320_fr-FR.jpg)](https://www.bing.com/th?id=OHR.BNPsunrise_FR-FR6648118172_UHD.jpg) |
+| 2026-12-06 | Millénaire d’une nation | Le Bastion des pêcheurs surplombant le Danube, Budapest, Hongrie (© ZoltanGabor/Getty Images) | [![Millénaire d’une nation](https://cdn.jsdelivr.net/gh/binguhd/binguhd-2026@main/bing-320-fr-FR-2026/20261206_320_fr-FR.jpg)](https://www.bing.com/th?id=OHR.BlueDanube_FR-FR6093280311_UHD.jpg) |
+| 2026-12-05 | Entre plage et mangrove | Mangroves sur l’île de Sanibel, Floride, États-Unis (© Diana Robinson Photography/Getty Images) | [![Entre plage et mangrove](https://cdn.jsdelivr.net/gh/binguhd/binguhd-2026@main/bing-320-fr-FR-2026/20261205_320_fr-FR.jpg)](https://www.bing.com/th?id=OHR.SanibelMangroves_FR-FR5951256915_UHD.jpg) |
+| 2026-12-04 | Un sprinter naturel | Guéparde et son petit, Samburu, Kenya (© Andy Rouse/Nature Picture Library) | [![Un sprinter naturel](https://cdn.jsdelivr.net/gh/binguhd/binguhd-2026@main/bing-320-fr-FR-2026/20261204_320_fr-FR.jpg)](https://www.bing.com/th?id=OHR.CheetahLove_FR-FR2952592865_UHD.jpg) |
+| 2026-12-03 | Les racines de l’Histoire | Banyan indien sur une arche en ruines, Parc national de Ranthambore, Inde (© Vincent Grafhorst/Minden Pictures) | [![Les racines de l’Histoire](https://cdn.jsdelivr.net/gh/binguhd/binguhd-2026@main/bing-320-fr-FR-2026/20261203_320_fr-FR.jpg)](https://www.bing.com/th?id=OHR.FicasBenghalensis_FR-FR8483922744_UHD.jpg) |
+| 2026-12-02 | L'aube sur La Valette | Cité historique de la Valette, Malte (© RudyBalasko/Getty Images) | [![L'aube sur La Valette](https://cdn.jsdelivr.net/gh/binguhd/binguhd-2026@main/bing-320-fr-FR-2026/20261202_320_fr-FR.jpg)](https://www.bing.com/th?id=OHR.ValettaSunrise_FR-FR3681826465_UHD.jpg) |
+| 2026-12-01 | Le royaume des empereurs | Manchots empereurs, Terre de la Reine Maud, Antarctique (© Stefan Christmann/Nature Picture Library) | [![Le royaume des empereurs](https://cdn.jsdelivr.net/gh/binguhd/binguhd-2026@main/bing-320-fr-FR-2026/20261201_320_fr-FR.jpg)](https://www.bing.com/th?id=OHR.EmperorAntarctica_FR-FR3759602204_UHD.jpg) |
