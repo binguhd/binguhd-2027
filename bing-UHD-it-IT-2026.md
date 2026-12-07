@@ -1,0 +1,14 @@
+# Sfondo giornaliero di Bing - UHD - it-IT - 2026
+
+> Ultimo aggiornamento：2026-12-07 23:52:15 UTC
+
+| Data | Titolo | Copyright | Miniatura |
+| :---: | :---: | :---: | :---: |
+| 2026-12-08 | La magia dell’aurora boreale | Aurora boreale, foresta innevata a Levi, Lapponia, Finlandia (© Roberto Moiola/Getty Images) | [![La magia dell’aurora boreale](https://cdn.jsdelivr.net/gh/binguhd/binguhd-2026@main/bing-320-it-IT-2026/20261208_320_it-IT.jpg)](https://www.bing.com/th?id=OHR.LaplandTree_IT-IT4171627670_UHD.jpg) |
+| 2026-12-07 | La bellezza di Banff | Lago Moraine, Parco Nazionale Banff, Canada (© sara_winter/Getty Images) | [![La bellezza di Banff](https://cdn.jsdelivr.net/gh/binguhd/binguhd-2026@main/bing-320-it-IT-2026/20261207_320_it-IT.jpg)](https://www.bing.com/th?id=OHR.BNPsunrise_IT-IT2933010710_UHD.jpg) |
+| 2026-12-06 | Un panorama da fiaba | Bastione dei Pescatori sul Danubio, Budapest, Ungheria (© ZoltanGabor/Getty Images) | [![Un panorama da fiaba](https://cdn.jsdelivr.net/gh/binguhd/binguhd-2026@main/bing-320-it-IT-2026/20261206_320_it-IT.jpg)](https://www.bing.com/th?id=OHR.BlueDanube_IT-IT2541102273_UHD.jpg) |
+| 2026-12-05 | Dove l’acqua incontra la vita | Canale tra le mangrovie, Bowman's Beach, Sanibel Island, Florida, USA (© Diana Robinson Photography/Getty Images) | [![Dove l’acqua incontra la vita](https://cdn.jsdelivr.net/gh/binguhd/binguhd-2026@main/bing-320-it-IT-2026/20261205_320_it-IT.jpg)](https://www.bing.com/th?id=OHR.SanibelMangroves_IT-IT1241747655_UHD.jpg) |
+| 2026-12-04 | Macchie indelebili nella savana | Un ghepardo col suo cucciolo, Samburu, Kenya (© Andy Rouse/Nature Picture Library) | [![Macchie indelebili nella savana](https://cdn.jsdelivr.net/gh/binguhd/binguhd-2026@main/bing-320-it-IT-2026/20261204_320_it-IT.jpg)](https://www.bing.com/th?id=OHR.CheetahLove_IT-IT8909260700_UHD.jpg) |
+| 2026-12-03 | Radici nel passato | Baniano sulle rovine di un arco, Parco Nazionale di Ranthambore, India (© Vincent Grafhorst/Minden Pictures) | [![Radici nel passato](https://cdn.jsdelivr.net/gh/binguhd/binguhd-2026@main/bing-320-it-IT-2026/20261203_320_it-IT.jpg)](https://www.bing.com/th?id=OHR.FicasBenghalensis_IT-IT7386722000_UHD.jpg) |
+| 2026-12-02 | La Valletta al risveglio | La Valletta, città storica, Malta (© RudyBalasko/Getty Images) | [![La Valletta al risveglio](https://cdn.jsdelivr.net/gh/binguhd/binguhd-2026@main/bing-320-it-IT-2026/20261202_320_it-IT.jpg)](https://www.bing.com/th?id=OHR.ValettaSunrise_IT-IT6961262669_UHD.jpg) |
+| 2026-12-01 | La casa degli imperatori | Pinguini Imperatore, Terra della Regina Maud, Antartide (© Stefan Christmann/Nature Picture Library) | [![La casa degli imperatori](https://cdn.jsdelivr.net/gh/binguhd/binguhd-2026@main/bing-320-it-IT-2026/20261201_320_it-IT.jpg)](https://www.bing.com/th?id=OHR.EmperorAntarctica_IT-IT6418038587_UHD.jpg) |
