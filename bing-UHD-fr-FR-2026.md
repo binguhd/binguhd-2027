@@ -1,9 +1,10 @@
 # Fond d'écran quotidien Bing - UHD - fr-FR - 2026
 
-> Dernière mise à jour：2026-12-08 09:02:26 UTC
+> Dernière mise à jour：2026-12-09 08:35:29 UTC
 
 | Date | Titre | Droits d'auteur | Vignette |
 | :---: | :---: | :---: | :---: |
+| 2026-12-09 | Éclat doré de l’Histoire | Temple d'Apollon à Side, Antalya, Türkiye (© ozgurdonmaz/Getty Images) | [![Éclat doré de l’Histoire](https://cdn.jsdelivr.net/gh/binguhd/binguhd-2026@main/bing-320-fr-FR-2026/20261209_320_fr-FR.jpg)](https://www.bing.com/th?id=OHR.TempleApollo_FR-FR8010902694_UHD.jpg) |
 | 2026-12-08 | Danse des aurores boréales | Forêt sous les aurores boréales, Levi, Laponie, Finlande  (© Roberto Moiola/Getty Images) | [![Danse des aurores boréales](https://cdn.jsdelivr.net/gh/binguhd/binguhd-2026@main/bing-320-fr-FR-2026/20261208_320_fr-FR.jpg)](https://www.bing.com/th?id=OHR.LaplandTree_FR-FR7446657806_UHD.jpg) |
 | 2026-12-07 | Reflet de la beauté | Lac Moraine, Parc national de Banff, Canada (© sara_winter/Getty Images) | [![Reflet de la beauté](https://cdn.jsdelivr.net/gh/binguhd/binguhd-2026@main/bing-320-fr-FR-2026/20261207_320_fr-FR.jpg)](https://www.bing.com/th?id=OHR.BNPsunrise_FR-FR6648118172_UHD.jpg) |
 | 2026-12-06 | Millénaire d’une nation | Le Bastion des pêcheurs surplombant le Danube, Budapest, Hongrie (© ZoltanGabor/Getty Images) | [![Millénaire d’une nation](https://cdn.jsdelivr.net/gh/binguhd/binguhd-2026@main/bing-320-fr-FR-2026/20261206_320_fr-FR.jpg)](https://www.bing.com/th?id=OHR.BlueDanube_FR-FR6093280311_UHD.jpg) |
