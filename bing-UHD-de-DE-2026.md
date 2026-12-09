@@ -1,9 +1,10 @@
 # Bing-Tägliches Hintergrundbild - UHD - de-DE - 2026
 
-> Zuletzt aktualisiert：2026-12-08 08:59:50 UTC
+> Zuletzt aktualisiert：2026-12-09 08:33:02 UTC
 
 | Datum | Titel | Urheberrecht | Vorschaubild |
 | :---: | :---: | :---: | :---: |
+| 2026-12-09 | Im Glanz der Geschichte | Apollon-Tempel in Side, Antalya, Türkei (© ozgurdonmaz/Getty Images) | [![Im Glanz der Geschichte](https://cdn.jsdelivr.net/gh/binguhd/binguhd-2026@main/bing-320-de-DE-2026/20261209_320_de-DE.jpg)](https://www.bing.com/th?id=OHR.TempleApollo_DE-DE5931597426_UHD.jpg) |
 | 2026-12-08 | Tanz der Nordlichter | Schneebedeckter Wald unter den Nordlichtern, Levi, Lappland, Finnland (© Roberto Moiola/Getty Images) | [![Tanz der Nordlichter](https://cdn.jsdelivr.net/gh/binguhd/binguhd-2026@main/bing-320-de-DE-2026/20261208_320_de-DE.jpg)](https://www.bing.com/th?id=OHR.LaplandTree_DE-DE5492760380_UHD.jpg) |
 | 2026-12-07 | Strahlende Schönheit | Moraine Lake, Banff-Nationalpark, Kanada (© sara_winter/Getty Images) | [![Strahlende Schönheit](https://cdn.jsdelivr.net/gh/binguhd/binguhd-2026@main/bing-320-de-DE-2026/20261207_320_de-DE.jpg)](https://www.bing.com/th?id=OHR.BNPsunrise_DE-DE5003533892_UHD.jpg) |
 | 2026-12-06 | Ein Panorama wie aus dem Bilderbuch | Die Fischerbastei mit Blick auf die Donau, Budapest, Ungarn (© ZoltanGabor/Getty Images) | [![Ein Panorama wie aus dem Bilderbuch](https://cdn.jsdelivr.net/gh/binguhd/binguhd-2026@main/bing-320-de-DE-2026/20261206_320_de-DE.jpg)](https://www.bing.com/th?id=OHR.BlueDanube_DE-DE4416388051_UHD.jpg) |
