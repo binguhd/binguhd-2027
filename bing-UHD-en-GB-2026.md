@@ -1,9 +1,10 @@
 # Bing Daily Wallpaper - UHD - en-GB - 2026
 
-> Last updated：2026-12-08 09:00:43 UTC
+> Last updated：2026-12-09 08:34:03 UTC
 
 | Date | Title | Copyright | Thumbnail |
 | :---: | :---: | :---: | :---: |
+| 2026-12-10 | The golden glow of history | Temple of Apollo in Side, Antalya, Türkiye (© ozgurdonmaz/Getty Images) | [![The golden glow of history](https://cdn.jsdelivr.net/gh/binguhd/binguhd-2026@main/bing-320-en-GB-2026/20261210_320_en-GB.jpg)](https://www.bing.com/th?id=OHR.TempleApollo_EN-GB0738233131_UHD.jpg) |
 | 2026-12-09 | Dance of the Northern Lights | Snow-covered forest under the Northern Lights, Levi, Lapland, Finland (© Roberto Moiola/Getty Images) | [![Dance of the Northern Lights](https://cdn.jsdelivr.net/gh/binguhd/binguhd-2026@main/bing-320-en-GB-2026/20261209_320_en-GB.jpg)](https://www.bing.com/th?id=OHR.LaplandTree_EN-GB5104604888_UHD.jpg) |
 | 2026-12-08 | Beauty in Banff | Moraine Lake, Banff National Park, Canada (© sara_winter/Getty Images) | [![Beauty in Banff](https://cdn.jsdelivr.net/gh/binguhd/binguhd-2026@main/bing-320-en-GB-2026/20261208_320_en-GB.jpg)](https://www.bing.com/th?id=OHR.BNPsunrise_EN-GB4709270627_UHD.jpg) |
 | 2026-12-07 | Storybook panorama | Fisherman's Bastion overlooking the Danube, Budapest, Hungary (© ZoltanGabor/Getty Images) | [![Storybook panorama](https://cdn.jsdelivr.net/gh/binguhd/binguhd-2026@main/bing-320-en-GB-2026/20261207_320_en-GB.jpg)](https://www.bing.com/th?id=OHR.BlueDanube_EN-GB6153173745_UHD.jpg) |
