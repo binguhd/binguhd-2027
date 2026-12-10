@@ -1,9 +1,10 @@
 # Sfondo giornaliero di Bing - UHD - it-IT - 2026
 
-> Ultimo aggiornamento：2026-12-09 08:35:57 UTC
+> Ultimo aggiornamento：2026-12-10 12:03:20 UTC
 
 | Data | Titolo | Copyright | Miniatura |
 | :---: | :---: | :---: | :---: |
+| 2026-12-10 | Il respiro della natura | Un daino all’alba, Cheshire, Inghilterra (© Ben Hall/Nature Picture Library) | [![Il respiro della natura](https://cdn.jsdelivr.net/gh/binguhd/binguhd-2026@main/bing-320-it-IT-2026/20261210_320_it-IT.jpg)](https://www.bing.com/th?id=OHR.CheshireDeer_IT-IT7145243759_UHD.jpg) |
 | 2026-12-09 | La storia si tinge di oro | Tempio di Apollo a Side, Antalya, Turchia (© ozgurdonmaz/Getty Images) | [![La storia si tinge di oro](https://cdn.jsdelivr.net/gh/binguhd/binguhd-2026@main/bing-320-it-IT-2026/20261209_320_it-IT.jpg)](https://www.bing.com/th?id=OHR.TempleApollo_IT-IT5531349211_UHD.jpg) |
 | 2026-12-08 | La magia dell’aurora boreale | Aurora boreale, foresta innevata a Levi, Lapponia, Finlandia (© Roberto Moiola/Getty Images) | [![La magia dell’aurora boreale](https://cdn.jsdelivr.net/gh/binguhd/binguhd-2026@main/bing-320-it-IT-2026/20261208_320_it-IT.jpg)](https://www.bing.com/th?id=OHR.LaplandTree_IT-IT4171627670_UHD.jpg) |
 | 2026-12-07 | La bellezza di Banff | Lago Moraine, Parco Nazionale Banff, Canada (© sara_winter/Getty Images) | [![La bellezza di Banff](https://cdn.jsdelivr.net/gh/binguhd/binguhd-2026@main/bing-320-it-IT-2026/20261207_320_it-IT.jpg)](https://www.bing.com/th?id=OHR.BNPsunrise_IT-IT2933010710_UHD.jpg) |
