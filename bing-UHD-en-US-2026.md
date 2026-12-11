@@ -1,9 +1,10 @@
 # Bing Daily Wallpaper - UHD - en-US - 2026
 
-> Last updated：2026-12-10 12:02:24 UTC
+> Last updated：2026-12-11 12:50:21 UTC
 
 | Date | Title | Copyright | Thumbnail |
 | :---: | :---: | :---: | :---: |
+| 2026-12-12 | Celebrating nature's giants | Panoramic view of Himalayan peaks from Chopta, Uttarakhand, India (© anand purohit/Getty Images) | [![Celebrating nature's giants](https://cdn.jsdelivr.net/gh/binguhd/binguhd-2026@main/bing-320-en-US-2026/20261212_320_en-US.jpg)](https://www.bing.com/th?id=OHR.ChoptaTrek_EN-US2628208207_UHD.jpg) |
 | 2026-12-11 | Breath of the wild | Fallow deer at dawn, Cheshire, England (© Ben Hall/Nature Picture Library) | [![Breath of the wild](https://cdn.jsdelivr.net/gh/binguhd/binguhd-2026@main/bing-320-en-US-2026/20261211_320_en-US.jpg)](https://www.bing.com/th?id=OHR.CheshireDeer_EN-US3821670690_UHD.jpg) |
 | 2026-12-10 | The golden glow of history | Temple of Apollo in Side, Antalya, Türkiye (© ozgurdonmaz/Getty Images) | [![The golden glow of history](https://cdn.jsdelivr.net/gh/binguhd/binguhd-2026@main/bing-320-en-US-2026/20261210_320_en-US.jpg)](https://www.bing.com/th?id=OHR.TempleApollo_EN-US8056177686_UHD.jpg) |
 | 2026-12-09 | Dance of the Northern Lights | Snow-covered forest under the Northern Lights, Levi, Lapland, Finland (© Roberto Moiola/Getty Images) | [![Dance of the Northern Lights](https://cdn.jsdelivr.net/gh/binguhd/binguhd-2026@main/bing-320-en-US-2026/20261209_320_en-US.jpg)](https://www.bing.com/th?id=OHR.LaplandTree_EN-US7910101091_UHD.jpg) |
