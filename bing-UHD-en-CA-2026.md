@@ -1,9 +1,10 @@
 # Bing Daily Wallpaper - UHD - en-CA - 2026
 
-> Last updated：2026-12-11 12:48:25 UTC
+> Last updated：2026-12-12 12:58:45 UTC
 
 | Date | Title | Copyright | Thumbnail |
 | :---: | :---: | :---: | :---: |
+| 2026-12-13 | Hailing a holiday favourite | Poinsettia plant (© egiadone/Getty Images) | [![Hailing a holiday favourite](https://cdn.jsdelivr.net/gh/binguhd/binguhd-2026@main/bing-320-en-CA-2026/20261213_320_en-CA.jpg)](https://www.bing.com/th?id=OHR.PoinsettiaSparkle_EN-CA3231349347_UHD.jpg) |
 | 2026-12-12 | Celebrating nature's giants | Panoramic view of Himalayan peaks from Chopta, Uttarakhand, India (© anand purohit/Getty Images) | [![Celebrating nature's giants](https://cdn.jsdelivr.net/gh/binguhd/binguhd-2026@main/bing-320-en-CA-2026/20261212_320_en-CA.jpg)](https://www.bing.com/th?id=OHR.ChoptaTrek_EN-CA2992250070_UHD.jpg) |
 | 2026-12-11 | Breath of the wild | Fallow deer at dawn, Cheshire, England (© Ben Hall/Nature Picture Library) | [![Breath of the wild](https://cdn.jsdelivr.net/gh/binguhd/binguhd-2026@main/bing-320-en-CA-2026/20261211_320_en-CA.jpg)](https://www.bing.com/th?id=OHR.CheshireDeer_EN-CA9994677172_UHD.jpg) |
 | 2026-12-10 | The golden glow of history | Temple of Apollo in Side, Antalya, Türkiye (© ozgurdonmaz/Getty Images) | [![The golden glow of history](https://cdn.jsdelivr.net/gh/binguhd/binguhd-2026@main/bing-320-en-CA-2026/20261210_320_en-CA.jpg)](https://www.bing.com/th?id=OHR.TempleApollo_EN-CA6572201079_UHD.jpg) |
