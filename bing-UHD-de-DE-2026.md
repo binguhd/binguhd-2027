@@ -1,9 +1,10 @@
 # Bing-Tägliches Hintergrundbild - UHD - de-DE - 2026
 
-> Zuletzt aktualisiert：2026-12-11 12:47:59 UTC
+> Zuletzt aktualisiert：2026-12-12 12:58:15 UTC
 
 | Datum | Titel | Urheberrecht | Vorschaubild |
 | :---: | :---: | :---: | :---: |
+| 2026-12-12 | Klassiker der Weihnachtszeit | Weihnachtsstern (© egiadone/Getty Images) | [![Klassiker der Weihnachtszeit](https://cdn.jsdelivr.net/gh/binguhd/binguhd-2026@main/bing-320-de-DE-2026/20261212_320_de-DE.jpg)](https://www.bing.com/th?id=OHR.PoinsettiaSparkle_DE-DE6577030314_UHD.jpg) |
 | 2026-12-11 | Giganten der Natur | Panoramablick auf die Gipfel des Himalaya von Chopta, Uttarakhand, Indien (© Anand Purohit/Getty Images) | [![Giganten der Natur](https://cdn.jsdelivr.net/gh/binguhd/binguhd-2026@main/bing-320-de-DE-2026/20261211_320_de-DE.jpg)](https://www.bing.com/th?id=OHR.ChoptaTrek_DE-DE6079611070_UHD.jpg) |
 | 2026-12-10 | Ein Hauch von Wildnis | Damhirsch im Morgengrauen, Cheshire, England (© Ben Hall/Nature Picture Library) | [![Ein Hauch von Wildnis](https://cdn.jsdelivr.net/gh/binguhd/binguhd-2026@main/bing-320-de-DE-2026/20261210_320_de-DE.jpg)](https://www.bing.com/th?id=OHR.CheshireDeer_DE-DE7311699329_UHD.jpg) |
 | 2026-12-09 | Im Glanz der Geschichte | Apollon-Tempel in Side, Antalya, Türkei (© ozgurdonmaz/Getty Images) | [![Im Glanz der Geschichte](https://cdn.jsdelivr.net/gh/binguhd/binguhd-2026@main/bing-320-de-DE-2026/20261209_320_de-DE.jpg)](https://www.bing.com/th?id=OHR.TempleApollo_DE-DE5931597426_UHD.jpg) |
