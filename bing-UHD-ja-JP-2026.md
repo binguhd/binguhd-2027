@@ -1,9 +1,10 @@
 # Bing デイリー壁紙 - UHD - ja-JP - 2026
 
-> 最終更新：2026-12-11 12:52:04 UTC
+> 最終更新：2026-12-12 13:01:55 UTC
 
 | 日付 | タイトル | 著作権 | サムネイル |
 | :---: | :---: | :---: | :---: |
+| 2026-12-12 | クリスマスの人気者 | ポインセチア (© egiadone/Getty Images) | [![クリスマスの人気者](https://cdn.jsdelivr.net/gh/binguhd/binguhd-2026@main/bing-320-ja-JP-2026/20261212_320_ja-JP.jpg)](https://www.bing.com/th?id=OHR.PoinsettiaSparkle_JA-JP4741328257_UHD.jpg) |
 | 2026-12-11 | 大自然の巨人たち | チョプタから望むヒマラヤの峰々のパノラマ、ウッタラーカンド州、インド (© anand purohit/Getty Images) | [![大自然の巨人たち](https://cdn.jsdelivr.net/gh/binguhd/binguhd-2026@main/bing-320-ja-JP-2026/20261211_320_ja-JP.jpg)](https://www.bing.com/th?id=OHR.ChoptaTrek_JA-JP4158556928_UHD.jpg) |
 | 2026-12-10 | 森に漂う白い息 | 夜明けのダマジカ、チェシャー州、イングランド (© Ben Hall/Nature Picture Library) | [![森に漂う白い息](https://cdn.jsdelivr.net/gh/binguhd/binguhd-2026@main/bing-320-ja-JP-2026/20261210_320_ja-JP.jpg)](https://www.bing.com/th?id=OHR.CheshireDeer_JA-JP8082534450_UHD.jpg) |
 | 2026-12-09 | 黄金色に輝く古代遺跡 | アポロン神殿、シデ、アンタルヤ、トルコ (© ozgurdonmaz/Getty Images) | [![黄金色に輝く古代遺跡](https://cdn.jsdelivr.net/gh/binguhd/binguhd-2026@main/bing-320-ja-JP-2026/20261209_320_ja-JP.jpg)](https://www.bing.com/th?id=OHR.TempleApollo_JA-JP1825412571_UHD.jpg) |
