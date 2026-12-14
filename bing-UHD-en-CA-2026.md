@@ -1,9 +1,10 @@
 # Bing Daily Wallpaper - UHD - en-CA - 2026
 
-> Last updated：2026-12-13 10:46:17 UTC
+> Last updated：2026-12-14 11:33:11 UTC
 
 | Date | Title | Copyright | Thumbnail |
 | :---: | :---: | :---: | :---: |
+| 2026-12-15 | Birdwatchers assemble! | Common redpoll perched in alder during a snowstorm in New York (© Marie Read/Minden Pictures) | [![Birdwatchers assemble!](https://cdn.jsdelivr.net/gh/binguhd/binguhd-2026@main/bing-320-en-CA-2026/20261215_320_en-CA.jpg)](https://www.bing.com/th?id=OHR.CarduelisFlammea_EN-CA3616305370_UHD.jpg) |
 | 2026-12-14 | Small but sturdy | Icelandic horses at sunset (© Jude Limage/Getty Images) | [![Small but sturdy](https://cdn.jsdelivr.net/gh/binguhd/binguhd-2026@main/bing-320-en-CA-2026/20261214_320_en-CA.jpg)](https://www.bing.com/th?id=OHR.FourGait_EN-CA3451376310_UHD.jpg) |
 | 2026-12-13 | Hailing a holiday favourite | Poinsettia plant (© egiadone/Getty Images) | [![Hailing a holiday favourite](https://cdn.jsdelivr.net/gh/binguhd/binguhd-2026@main/bing-320-en-CA-2026/20261213_320_en-CA.jpg)](https://www.bing.com/th?id=OHR.PoinsettiaSparkle_EN-CA3231349347_UHD.jpg) |
 | 2026-12-12 | Celebrating nature's giants | Panoramic view of Himalayan peaks from Chopta, Uttarakhand, India (© anand purohit/Getty Images) | [![Celebrating nature's giants](https://cdn.jsdelivr.net/gh/binguhd/binguhd-2026@main/bing-320-en-CA-2026/20261212_320_en-CA.jpg)](https://www.bing.com/th?id=OHR.ChoptaTrek_EN-CA2992250070_UHD.jpg) |
