@@ -1,9 +1,11 @@
 # Bing デイリー壁紙 - UHD - ja-JP - 2026
 
-> 最終更新：2026-12-14 11:36:23 UTC
+> 最終更新：2026-12-15 17:40:45 UTC
 
 | 日付 | タイトル | 著作権 | サムネイル |
 | :---: | :---: | :---: | :---: |
+| 2026-12-16 | 雪山を染める朝の光 | 朝日に照らされるトウヒの森と山々、ポクリュカ、スロベニア (© 24K-Production/Alamy) | [![雪山を染める朝の光](https://cdn.jsdelivr.net/gh/binguhd/binguhd-2026@main/bing-320-ja-JP-2026/20261216_320_ja-JP.jpg)](https://www.bing.com/th?id=OHR.Pokljuka_JA-JP0642522909_UHD.jpg) |
+| 2026-12-15 | 光に包まれる黒い森 | ラヴェンナ渓谷のクリスマスマーケット、シュヴァルツヴァルト、ドイツ (© Arnulf Hettrich/Getty Images) | [![光に包まれる黒い森](https://cdn.jsdelivr.net/gh/binguhd/binguhd-2026@main/bing-320-ja-JP-2026/20261215_320_ja-JP.jpg)](https://www.bing.com/th?id=OHR.BlackForest_JA-JP5336373925_UHD.jpg) |
 | 2026-12-14 | 冬の野鳥を探して | 吹雪の中、ハンノキの枝にとまるベニヒワ、ニューヨーク (© Marie Read/Minden Pictures) | [![冬の野鳥を探して](https://cdn.jsdelivr.net/gh/binguhd/binguhd-2026@main/bing-320-ja-JP-2026/20261214_320_ja-JP.jpg)](https://www.bing.com/th?id=OHR.CarduelisFlammea_JA-JP5126709913_UHD.jpg) |
 | 2026-12-13 | 小さくてもたくましい | 夕暮れのアイスランドホース (© Jude Limage/Getty Images) | [![小さくてもたくましい](https://cdn.jsdelivr.net/gh/binguhd/binguhd-2026@main/bing-320-ja-JP-2026/20261213_320_ja-JP.jpg)](https://www.bing.com/th?id=OHR.FourGait_JA-JP4928603182_UHD.jpg) |
 | 2026-12-12 | クリスマスの人気者 | ポインセチア (© egiadone/Getty Images) | [![クリスマスの人気者](https://cdn.jsdelivr.net/gh/binguhd/binguhd-2026@main/bing-320-ja-JP-2026/20261212_320_ja-JP.jpg)](https://www.bing.com/th?id=OHR.PoinsettiaSparkle_JA-JP4741328257_UHD.jpg) |
