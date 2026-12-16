@@ -1,9 +1,10 @@
 # Bing-Tägliches Hintergrundbild - UHD - de-DE - 2026
 
-> Zuletzt aktualisiert：2026-12-15 17:36:56 UTC
+> Zuletzt aktualisiert：2026-12-16 10:34:22 UTC
 
 | Datum | Titel | Urheberrecht | Vorschaubild |
 | :---: | :---: | :---: | :---: |
+| 2026-12-16 | Schnee und Alpenglühen | Fichtenwald und Berge bei Sonnenaufgang, Pokljuka, Slowenien (© 24K-Production/Alamy) | [![Schnee und Alpenglühen](https://cdn.jsdelivr.net/gh/binguhd/binguhd-2026@main/bing-320-de-DE-2026/20261216_320_de-DE.jpg)](https://www.bing.com/th?id=OHR.Pokljuka_DE-DE2443966192_UHD.jpg) |
 | 2026-12-15 | Leuchten im Schwarzwald | Weihnachtsmarkt in der Ravennaschlucht, Schwarzwald, Deutschland (© Arnulf Hettrich/Getty Images) | [![Leuchten im Schwarzwald](https://cdn.jsdelivr.net/gh/binguhd/binguhd-2026@main/bing-320-de-DE-2026/20261215_320_de-DE.jpg)](https://www.bing.com/th?id=OHR.BlackForest_DE-DE5127964828_UHD.jpg) |
 | 2026-12-14 | Gefiederter Besuch | Ein Birkenzeisig auf einem Erlenzweig während eines Schneesturms in New York, USA (© Marie Read/Minden Pictures) | [![Gefiederter Besuch](https://cdn.jsdelivr.net/gh/binguhd/binguhd-2026@main/bing-320-de-DE-2026/20261214_320_de-DE.jpg)](https://www.bing.com/th?id=OHR.CarduelisFlammea_DE-DE7388054400_UHD.jpg) |
 | 2026-12-13 | Klein, aber oho! | Islandpferde bei Sonnenuntergang (© Jude Limage/Getty Images) | [![Klein, aber oho!](https://cdn.jsdelivr.net/gh/binguhd/binguhd-2026@main/bing-320-de-DE-2026/20261213_320_de-DE.jpg)](https://www.bing.com/th?id=OHR.FourGait_DE-DE2565840557_UHD.jpg) |
