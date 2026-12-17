@@ -1,9 +1,10 @@
 # Fond d'écran quotidien Bing - UHD - fr-FR - 2026
 
-> Dernière mise à jour：2026-12-16 10:37:29 UTC
+> Dernière mise à jour：2026-12-17 03:56:17 UTC
 
 | Date | Titre | Droits d'auteur | Vignette |
 | :---: | :---: | :---: | :---: |
+| 2026-12-17 | Emprunter l’itinéraire panoramique | Train de Tadami traversant le pont n˚1, Japon (© iStock/Getty Images Plus) | [![Emprunter l’itinéraire panoramique](https://cdn.jsdelivr.net/gh/binguhd/binguhd-2026@main/bing-320-fr-FR-2026/20261217_320_fr-FR.jpg)](https://www.bing.com/th?id=OHR.TadamiLineTrain_FR-FR8637847420_UHD.jpg) |
 | 2026-12-16 | Neige et lueur alpine | Forêt d'épicéas au lever du soleil, Pokljuka, Slovénie (© 24K-Production/Alamy) | [![Neige et lueur alpine](https://cdn.jsdelivr.net/gh/binguhd/binguhd-2026@main/bing-320-fr-FR-2026/20261216_320_fr-FR.jpg)](https://www.bing.com/th?id=OHR.Pokljuka_FR-FR7265785805_UHD.jpg) |
 | 2026-12-15 | La Forêt-Noire s'illumine | Marché de Noël dans les gorges de Ravenna, Forêt-Noire, Allemagne (© Arnulf Hettrich/Getty Images) | [![La Forêt-Noire s'illumine](https://cdn.jsdelivr.net/gh/binguhd/binguhd-2026@main/bing-320-fr-FR-2026/20261215_320_fr-FR.jpg)](https://www.bing.com/th?id=OHR.BlackForest_FR-FR3926410664_UHD.jpg) |
 | 2026-12-14 | Avis aux ornithologues ! | Sizerin flammé lors d’une tempête de neige à New York, États-Unis (© Marie Read/Minden Pictures) | [![Avis aux ornithologues !](https://cdn.jsdelivr.net/gh/binguhd/binguhd-2026@main/bing-320-fr-FR-2026/20261214_320_fr-FR.jpg)](https://www.bing.com/th?id=OHR.CarduelisFlammea_FR-FR3925503926_UHD.jpg) |
