@@ -1,9 +1,10 @@
 # Bing Daily Wallpaper - UHD - en-CA - 2026
 
-> Last updated：2026-12-17 03:54:10 UTC
+> Last updated：2026-12-18 03:11:23 UTC
 
 | Date | Title | Copyright | Thumbnail |
 | :---: | :---: | :---: | :---: |
+| 2026-12-18 | Taking the scenic route | First Tadami River Bridge, Fukushima Prefecture, Japan (© iStock/Getty Images Plus) | [![Taking the scenic route](https://cdn.jsdelivr.net/gh/binguhd/binguhd-2026@main/bing-320-en-CA-2026/20261218_320_en-CA.jpg)](https://www.bing.com/th?id=OHR.TadamiLineTrain_EN-CA7571627233_UHD.jpg) |
 | 2026-12-17 | Snow and alpenglow | Spruce forest and mountains at sunrise, Pokljuka, Slovenia (© 24K-Production/Alamy) | [![Snow and alpenglow](https://cdn.jsdelivr.net/gh/binguhd/binguhd-2026@main/bing-320-en-CA-2026/20261217_320_en-CA.jpg)](https://www.bing.com/th?id=OHR.Pokljuka_EN-CA7289460482_UHD.jpg) |
 | 2026-12-16 | Aglow in the Black Forest | Christmas market in the Ravenna Gorge, Black Forest, Germany (© Arnulf Hettrich/Getty Images) | [![Aglow in the Black Forest](https://cdn.jsdelivr.net/gh/binguhd/binguhd-2026@main/bing-320-en-CA-2026/20261216_320_en-CA.jpg)](https://www.bing.com/th?id=OHR.BlackForest_EN-CA3793679813_UHD.jpg) |
 | 2026-12-15 | Birdwatchers assemble! | Common redpoll perched in alder during a snowstorm in New York (© Marie Read/Minden Pictures) | [![Birdwatchers assemble!](https://cdn.jsdelivr.net/gh/binguhd/binguhd-2026@main/bing-320-en-CA-2026/20261215_320_en-CA.jpg)](https://www.bing.com/th?id=OHR.CarduelisFlammea_EN-CA3616305370_UHD.jpg) |
