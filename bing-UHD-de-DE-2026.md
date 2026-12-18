@@ -1,9 +1,10 @@
 # Bing-Tägliches Hintergrundbild - UHD - de-DE - 2026
 
-> Zuletzt aktualisiert：2026-12-17 03:53:36 UTC
+> Zuletzt aktualisiert：2026-12-18 03:10:52 UTC
 
 | Datum | Titel | Urheberrecht | Vorschaubild |
 | :---: | :---: | :---: | :---: |
+| 2026-12-18 | Glänzende Inspiration | Porto Venere, La Spezia, Italien (© Sean Pavone/Getty Images) | [![Glänzende Inspiration](https://cdn.jsdelivr.net/gh/binguhd/binguhd-2026@main/bing-320-de-DE-2026/20261218_320_de-DE.jpg)](https://www.bing.com/th?id=OHR.PortoVenere_DE-DE6629367553_UHD.jpg) |
 | 2026-12-17 | Eine malerische Strecke | Erste Tadami-Brücke, Präfektur Fukushima, Japan (© iStock/Getty Images Plus) | [![Eine malerische Strecke](https://cdn.jsdelivr.net/gh/binguhd/binguhd-2026@main/bing-320-de-DE-2026/20261217_320_de-DE.jpg)](https://www.bing.com/th?id=OHR.TadamiLineTrain_DE-DE3355004954_UHD.jpg) |
 | 2026-12-16 | Schnee und Alpenglühen | Fichtenwald und Berge bei Sonnenaufgang, Pokljuka, Slowenien (© 24K-Production/Alamy) | [![Schnee und Alpenglühen](https://cdn.jsdelivr.net/gh/binguhd/binguhd-2026@main/bing-320-de-DE-2026/20261216_320_de-DE.jpg)](https://www.bing.com/th?id=OHR.Pokljuka_DE-DE2443966192_UHD.jpg) |
 | 2026-12-15 | Leuchten im Schwarzwald | Weihnachtsmarkt in der Ravennaschlucht, Schwarzwald, Deutschland (© Arnulf Hettrich/Getty Images) | [![Leuchten im Schwarzwald](https://cdn.jsdelivr.net/gh/binguhd/binguhd-2026@main/bing-320-de-DE-2026/20261215_320_de-DE.jpg)](https://www.bing.com/th?id=OHR.BlackForest_DE-DE5127964828_UHD.jpg) |
