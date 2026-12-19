@@ -1,9 +1,10 @@
 # Bing Daily Wallpaper - UHD - en-US - 2026
 
-> Last updated：2026-12-18 03:13:25 UTC
+> Last updated：2026-12-19 03:06:26 UTC
 
 | Date | Title | Copyright | Thumbnail |
 | :---: | :---: | :---: | :---: |
+| 2026-12-19 | The glow of inspiration | Porto Venere, La Spezia, Italy (© Sean Pavone/Getty Images) | [![The glow of inspiration](https://cdn.jsdelivr.net/gh/binguhd/binguhd-2026@main/bing-320-en-US-2026/20261219_320_en-US.jpg)](https://www.bing.com/th?id=OHR.PortoVenere_EN-US4168711770_UHD.jpg) |
 | 2026-12-18 | Taking the scenic route | First Tadami River Bridge, Fukushima Prefecture, Japan (© iStock/Getty Images Plus) | [![Taking the scenic route](https://cdn.jsdelivr.net/gh/binguhd/binguhd-2026@main/bing-320-en-US-2026/20261218_320_en-US.jpg)](https://www.bing.com/th?id=OHR.TadamiLineTrain_EN-US7961115982_UHD.jpg) |
 | 2026-12-17 | Snow and alpenglow | Spruce forest and mountains at sunrise, Pokljuka, Slovenia (© 24K-Production/Alamy) | [![Snow and alpenglow](https://cdn.jsdelivr.net/gh/binguhd/binguhd-2026@main/bing-320-en-US-2026/20261217_320_en-US.jpg)](https://www.bing.com/th?id=OHR.Pokljuka_EN-US7749486814_UHD.jpg) |
 | 2026-12-16 | Aglow in the Black Forest | Christmas market in the Ravenna Gorge, Black Forest, Germany (© Arnulf Hettrich/Getty Images) | [![Aglow in the Black Forest](https://cdn.jsdelivr.net/gh/binguhd/binguhd-2026@main/bing-320-en-US-2026/20261216_320_en-US.jpg)](https://www.bing.com/th?id=OHR.BlackForest_EN-US3776423690_UHD.jpg) |
