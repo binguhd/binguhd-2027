@@ -1,9 +1,10 @@
 # Fond d'écran quotidien Bing - UHD - fr-FR - 2026
 
-> Dernière mise à jour：2026-12-18 03:14:00 UTC
+> Dernière mise à jour：2026-12-19 03:06:56 UTC
 
 | Date | Titre | Droits d'auteur | Vignette |
 | :---: | :---: | :---: | :---: |
+| 2026-12-19 | Hiver en noir et blanc | Deux pandas géants acrobates, Sichuan, Chine (© Juan Carlos Munoz/Minden) | [![Hiver en noir et blanc](https://cdn.jsdelivr.net/gh/binguhd/binguhd-2026@main/bing-320-fr-FR-2026/20261219_320_fr-FR.jpg)](https://www.bing.com/th?id=OHR.Ailuropoda_FR-FR8477793367_UHD.jpg) |
 | 2026-12-18 | Lueur d'inspiration | Porto Venere, La Spezia, Italie (© Sean Pavone/Getty Images) | [![Lueur d'inspiration](https://cdn.jsdelivr.net/gh/binguhd/binguhd-2026@main/bing-320-fr-FR-2026/20261218_320_fr-FR.jpg)](https://www.bing.com/th?id=OHR.PortoVenere_FR-FR2895931220_UHD.jpg) |
 | 2026-12-17 | Emprunter l’itinéraire panoramique | Train de Tadami traversant le pont n˚1, Japon (© iStock/Getty Images Plus) | [![Emprunter l’itinéraire panoramique](https://cdn.jsdelivr.net/gh/binguhd/binguhd-2026@main/bing-320-fr-FR-2026/20261217_320_fr-FR.jpg)](https://www.bing.com/th?id=OHR.TadamiLineTrain_FR-FR8637847420_UHD.jpg) |
 | 2026-12-16 | Neige et lueur alpine | Forêt d'épicéas au lever du soleil, Pokljuka, Slovénie (© 24K-Production/Alamy) | [![Neige et lueur alpine](https://cdn.jsdelivr.net/gh/binguhd/binguhd-2026@main/bing-320-fr-FR-2026/20261216_320_fr-FR.jpg)](https://www.bing.com/th?id=OHR.Pokljuka_FR-FR7265785805_UHD.jpg) |
