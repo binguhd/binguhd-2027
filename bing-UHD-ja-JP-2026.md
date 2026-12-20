@@ -1,9 +1,10 @@
 # Bing デイリー壁紙 - UHD - ja-JP - 2026
 
-> 最終更新：2026-12-19 03:08:19 UTC
+> 最終更新：2026-12-20 02:53:30 UTC
 
 | 日付 | タイトル | 著作権 | サムネイル |
 | :---: | :---: | :---: | :---: |
+| 2026-12-20 | 極夜を彩る温かな光 | ノルウェーのハムノイ上空に広がるオーロラ (© Piotr Krzeslak/Shutterstock) | [![極夜を彩る温かな光](https://cdn.jsdelivr.net/gh/binguhd/binguhd-2026@main/bing-320-ja-JP-2026/20261220_320_ja-JP.jpg)](https://www.bing.com/th?id=OHR.Hamnoy_JA-JP6367932792_UHD.jpg) |
 | 2026-12-19 | 白と黒の冬景色 | 木に登る2頭のパンダ、四川省、中国 (© Juan Carlos Munoz/Minden) | [![白と黒の冬景色](https://cdn.jsdelivr.net/gh/binguhd/binguhd-2026@main/bing-320-ja-JP-2026/20261219_320_ja-JP.jpg)](https://www.bing.com/th?id=OHR.Ailuropoda_JA-JP6204234754_UHD.jpg) |
 | 2026-12-18 | 詩人を魅了した港町 | ポルトヴェーネレ、ラ・スペツィア、イタリア (© Sean Pavone/Getty Images) | [![詩人を魅了した港町](https://cdn.jsdelivr.net/gh/binguhd/binguhd-2026@main/bing-320-ja-JP-2026/20261218_320_ja-JP.jpg)](https://www.bing.com/th?id=OHR.PortoVenere_JA-JP6027701917_UHD.jpg) |
 | 2026-12-17 | 絶景を楽しむ列車の旅 | 第一只見川橋梁、福島県、日本 (© iStock/Getty Images Plus) | [![絶景を楽しむ列車の旅](https://cdn.jsdelivr.net/gh/binguhd/binguhd-2026@main/bing-320-ja-JP-2026/20261217_320_ja-JP.jpg)](https://www.bing.com/th?id=OHR.TadamiLineTrain_JA-JP0991078819_UHD.jpg) |
