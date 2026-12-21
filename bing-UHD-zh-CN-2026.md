@@ -1,9 +1,10 @@
 # Bing 每日壁纸 - UHD - zh-CN - 2026
 
-> 最后更新：2026-12-20 02:54:25 UTC
+> 最后更新：2026-12-21 03:10:35 UTC
 
 | 日期 | 标题 | 版权 | 缩略图 |
 | :---: | :---: | :---: | :---: |
+| 2026-12-21 | 班夫的美景 | 梦莲湖，班夫国家公园，加拿大 (© sara_winter/Getty Images) | [![班夫的美景](https://cdn.jsdelivr.net/gh/binguhd/binguhd-2026@main/bing-320-zh-CN-2026/20261221_320_zh-CN.jpg)](https://www.bing.com/th?id=OHR.BNPsunrise_ZH-CN2905271043_UHD.jpg) |
 | 2026-12-20 | 温暖极夜 | 哈姆诺伊上空的北极光，挪威 (© Piotr Krzeslak/Shutterstock) | [![温暖极夜](https://cdn.jsdelivr.net/gh/binguhd/binguhd-2026@main/bing-320-zh-CN-2026/20261220_320_zh-CN.jpg)](https://www.bing.com/th?id=OHR.Hamnoy_ZH-CN5658619076_UHD.jpg) |
 | 2026-12-19 | 黑白相映的冬天 | 两只正在爬树的大熊猫，四川省，中国 (© Juan Carlos Munoz/Minden) | [![黑白相映的冬天](https://cdn.jsdelivr.net/gh/binguhd/binguhd-2026@main/bing-320-zh-CN-2026/20261219_320_zh-CN.jpg)](https://www.bing.com/th?id=OHR.Ailuropoda_ZH-CN5419382955_UHD.jpg) |
 | 2026-12-18 | 灵感闪耀的光芒 | 韦内雷港，拉斯佩齐亚，意大利 (© Sean Pavone/Getty Images) | [![灵感闪耀的光芒](https://cdn.jsdelivr.net/gh/binguhd/binguhd-2026@main/bing-320-zh-CN-2026/20261218_320_zh-CN.jpg)](https://www.bing.com/th?id=OHR.PortoVenere_ZH-CN2256584154_UHD.jpg) |
