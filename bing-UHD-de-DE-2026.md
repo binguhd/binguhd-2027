@@ -1,9 +1,10 @@
 # Bing-Tägliches Hintergrundbild - UHD - de-DE - 2026
 
-> Zuletzt aktualisiert：2026-12-21 03:05:23 UTC
+> Zuletzt aktualisiert：2026-12-22 04:50:58 UTC
 
 | Datum | Titel | Urheberrecht | Vorschaubild |
 | :---: | :---: | :---: | :---: |
+| 2026-12-22 | Licht im Dunkel | Weihnachtsbeleuchtung am Leuchtturm von Cape Neddick in York, Maine, USA (© DenisTangneyJr/Getty Images) | [![Licht im Dunkel](https://cdn.jsdelivr.net/gh/binguhd/binguhd-2026@main/bing-320-de-DE-2026/20261222_320_de-DE.jpg)](https://www.bing.com/th?id=OHR.HolidayNeddick_DE-DE9346584589_UHD.jpg) |
 | 2026-12-21 | Goldenes Licht in der längsten Nacht | Die Siebzehn-Bogen-Brücke über den Kunming-See im Sommerpalast von Peking, China (© bingdian/Getty Images) | [![Goldenes Licht in der längsten Nacht](https://cdn.jsdelivr.net/gh/binguhd/binguhd-2026@main/bing-320-de-DE-2026/20261221_320_de-DE.jpg)](https://www.bing.com/th?id=OHR.KunmingSolstice_DE-DE8836702387_UHD.jpg) |
 | 2026-12-20 | Leuchtende Polarnacht | Nordlichter über Hamnøy in Norwegen (© Piotr Krzeslak/Shutterstock) | [![Leuchtende Polarnacht](https://cdn.jsdelivr.net/gh/binguhd/binguhd-2026@main/bing-320-de-DE-2026/20261220_320_de-DE.jpg)](https://www.bing.com/th?id=OHR.Hamnoy_DE-DE8041102588_UHD.jpg) |
 | 2026-12-19 | Winter in schwarz-weiß | Zwei Riesenpandas auf einem Baum, Sichuan, China (© Juan Carlos Munoz/Minden) | [![Winter in schwarz-weiß](https://cdn.jsdelivr.net/gh/binguhd/binguhd-2026@main/bing-320-de-DE-2026/20261219_320_de-DE.jpg)](https://www.bing.com/th?id=OHR.Ailuropoda_DE-DE7217319589_UHD.jpg) |
