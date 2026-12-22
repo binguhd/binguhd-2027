@@ -1,9 +1,10 @@
 # Bing Daily Wallpaper - UHD - en-CA - 2026
 
-> Last updated：2026-12-21 03:05:52 UTC
+> Last updated：2026-12-22 04:51:30 UTC
 
 | Date | Title | Copyright | Thumbnail |
 | :---: | :---: | :---: | :---: |
+| 2026-12-22 | Golden light on the longest night | The Seventeen-Arch Bridge over Kunming Lake in Beijing Summer Palace, China (© bingdian/Getty Images) | [![Golden light on the longest night](https://cdn.jsdelivr.net/gh/binguhd/binguhd-2026@main/bing-320-en-CA-2026/20261222_320_en-CA.jpg)](https://www.bing.com/th?id=OHR.KunmingSolstice_EN-CA4958077309_UHD.jpg) |
 | 2026-12-21 | Warming up the polar night | Aurora borealis over Hamnøy in Norway (© Piotr Krzeslak/Shutterstock) | [![Warming up the polar night](https://cdn.jsdelivr.net/gh/binguhd/binguhd-2026@main/bing-320-en-CA-2026/20261221_320_en-CA.jpg)](https://www.bing.com/th?id=OHR.Hamnoy_EN-CA3155196649_UHD.jpg) |
 | 2026-12-20 | A black and white winter | Two giant pandas climbing a tree, Sichuan, China (© Juan Carlos Munoz/Minden) | [![A black and white winter](https://cdn.jsdelivr.net/gh/binguhd/binguhd-2026@main/bing-320-en-CA-2026/20261220_320_en-CA.jpg)](https://www.bing.com/th?id=OHR.Ailuropoda_EN-CA4552764510_UHD.jpg) |
 | 2026-12-19 | The glow of inspiration | Porto Venere, La Spezia, Italy (© Sean Pavone/Getty Images) | [![The glow of inspiration](https://cdn.jsdelivr.net/gh/binguhd/binguhd-2026@main/bing-320-en-CA-2026/20261219_320_en-CA.jpg)](https://www.bing.com/th?id=OHR.PortoVenere_EN-CA4367846440_UHD.jpg) |
