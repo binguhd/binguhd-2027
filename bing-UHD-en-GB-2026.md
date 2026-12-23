@@ -1,9 +1,10 @@
 # Bing Daily Wallpaper - UHD - en-GB - 2026
 
-> Last updated：2026-12-22 04:52:04 UTC
+> Last updated：2026-12-23 04:01:04 UTC
 
 | Date | Title | Copyright | Thumbnail |
 | :---: | :---: | :---: | :---: |
+| 2026-12-24 | Wrapped in lights | The Dome restaurant in Edinburgh, Scotland (© Chris Mitchell Photography/Getty Images) | [![Wrapped in lights](https://cdn.jsdelivr.net/gh/binguhd/binguhd-2026@main/bing-320-en-GB-2026/20261224_320_en-GB.jpg)](https://www.bing.com/th?id=OHR.EdinburghHoliday_EN-GB3777281512_UHD.jpg) |
 | 2026-12-23 | A nub of festive magic | Festive lights on Cape Neddick Light in York, Maine, USA (© DenisTangneyJr/Getty Images) | [![A nub of festive magic](https://cdn.jsdelivr.net/gh/binguhd/binguhd-2026@main/bing-320-en-GB-2026/20261223_320_en-GB.jpg)](https://www.bing.com/th?id=OHR.HolidayNeddick_EN-GB3925885170_UHD.jpg) |
 | 2026-12-22 | Golden light on the longest night | The Seventeen-Arch Bridge over Kunming Lake in Beijing Summer Palace, China (© bingdian/Getty Images) | [![Golden light on the longest night](https://cdn.jsdelivr.net/gh/binguhd/binguhd-2026@main/bing-320-en-GB-2026/20261222_320_en-GB.jpg)](https://www.bing.com/th?id=OHR.KunmingSolstice_EN-GB2331509568_UHD.jpg) |
 | 2026-12-21 | Warming up the polar night | Aurora borealis over Hamnøy in Norway (© Piotr Krzeslak/Shutterstock) | [![Warming up the polar night](https://cdn.jsdelivr.net/gh/binguhd/binguhd-2026@main/bing-320-en-GB-2026/20261221_320_en-GB.jpg)](https://www.bing.com/th?id=OHR.Hamnoy_EN-GB4018996810_UHD.jpg) |
