@@ -1,9 +1,10 @@
 # Fond d'écran quotidien Bing - UHD - fr-FR - 2026
 
-> Dernière mise à jour：2026-12-22 04:53:50 UTC
+> Dernière mise à jour：2026-12-23 04:02:54 UTC
 
 | Date | Titre | Droits d'auteur | Vignette |
 | :---: | :---: | :---: | :---: |
+| 2026-12-23 | Enveloppé de lumières | Restaurant The Dome à Édimbourg, Écosse (© Chris Mitchell Photography/Getty Images) | [![Enveloppé de lumières](https://cdn.jsdelivr.net/gh/binguhd/binguhd-2026@main/bing-320-fr-FR-2026/20261223_320_fr-FR.jpg)](https://www.bing.com/th?id=OHR.EdinburghHoliday_FR-FR6918707150_UHD.jpg) |
 | 2026-12-22 | Cap sur la lumière | Phare de Cape Neddick illuminé, York, Maine, États-Unis (© DenisTangneyJr/Getty Images) | [![Cap sur la lumière](https://cdn.jsdelivr.net/gh/binguhd/binguhd-2026@main/bing-320-fr-FR-2026/20261222_320_fr-FR.jpg)](https://www.bing.com/th?id=OHR.HolidayNeddick_FR-FR2982974277_UHD.jpg) |
 | 2026-12-21 | Lumière dorée sous les arches | Le pont aux Dix-sept arches, Palais d’été de Beijing, Chine  (© bingdian/Getty Images) | [![Lumière dorée sous les arches](https://cdn.jsdelivr.net/gh/binguhd/binguhd-2026@main/bing-320-fr-FR-2026/20261221_320_fr-FR.jpg)](https://www.bing.com/th?id=OHR.KunmingSolstice_FR-FR8827147750_UHD.jpg) |
 | 2026-12-20 | De quoi réchauffer les nuits polaires | Aurores boréales au-dessus de Hamnøy, Norvège (© Piotr Krzeslak/Shutterstock) | [![De quoi réchauffer les nuits polaires](https://cdn.jsdelivr.net/gh/binguhd/binguhd-2026@main/bing-320-fr-FR-2026/20261220_320_fr-FR.jpg)](https://www.bing.com/th?id=OHR.Hamnoy_FR-FR3502044720_UHD.jpg) |
