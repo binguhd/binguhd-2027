@@ -1,9 +1,10 @@
 # Bing デイリー壁紙 - UHD - ja-JP - 2026
 
-> 最終更新：2026-12-22 04:55:19 UTC
+> 最終更新：2026-12-23 04:04:01 UTC
 
 | 日付 | タイトル | 著作権 | サムネイル |
 | :---: | :---: | :---: | :---: |
+| 2026-12-23 | 光に包まれた歴史的建物 | エディンバラのレストラン「ザ・ドーム」、スコットランド (© Chris Mitchell Photography/Getty Images) | [![光に包まれた歴史的建物](https://cdn.jsdelivr.net/gh/binguhd/binguhd-2026@main/bing-320-ja-JP-2026/20261223_320_ja-JP.jpg)](https://www.bing.com/th?id=OHR.EdinburghHoliday_JA-JP6913335352_UHD.jpg) |
 | 2026-12-22 | 灯台を彩るクリスマスの光 | : クリスマスのイルミネーションに彩られたケープ・ネディック灯台、ヨーク、メイン州、アメリカ (© DenisTangneyJr/Getty Images) | [![灯台を彩るクリスマスの光](https://cdn.jsdelivr.net/gh/binguhd/binguhd-2026@main/bing-320-ja-JP-2026/20261222_320_ja-JP.jpg)](https://www.bing.com/th?id=OHR.HolidayNeddick_JA-JP6725330333_UHD.jpg) |
 | 2026-12-21 | 冬至の夕日に輝く橋 | 北京の頤和園にある昆明湖に架かる十七孔橋、中国 (© bingdian/Getty Images) | [![冬至の夕日に輝く橋](https://cdn.jsdelivr.net/gh/binguhd/binguhd-2026@main/bing-320-ja-JP-2026/20261221_320_ja-JP.jpg)](https://www.bing.com/th?id=OHR.KunmingSolstice_JA-JP6531087765_UHD.jpg) |
 | 2026-12-20 | 極夜を彩る温かな光 | ノルウェーのハムノイ上空に広がるオーロラ (© Piotr Krzeslak/Shutterstock) | [![極夜を彩る温かな光](https://cdn.jsdelivr.net/gh/binguhd/binguhd-2026@main/bing-320-ja-JP-2026/20261220_320_ja-JP.jpg)](https://www.bing.com/th?id=OHR.Hamnoy_JA-JP6367932792_UHD.jpg) |
