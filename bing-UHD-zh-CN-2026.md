@@ -1,9 +1,10 @@
 # Bing 每日壁纸 - UHD - zh-CN - 2026
 
-> 最后更新：2026-12-23 04:04:39 UTC
+> 最后更新：2026-12-24 04:10:22 UTC
 
 | 日期 | 标题 | 版权 | 缩略图 |
 | :---: | :---: | :---: | :---: |
+| 2026-12-24 | 圣诞节前夜 | 圣诞集市上的雪花球，萨尔茨堡，奥地利 (© George Pachantouris/Getty Images) | [![圣诞节前夜](https://cdn.jsdelivr.net/gh/binguhd/binguhd-2026@main/bing-320-zh-CN-2026/20261224_320_zh-CN.jpg)](https://www.bing.com/th?id=OHR.SantaStockings_ZH-CN9883648008_UHD.jpg) |
 | 2026-12-23 | 披上璀璨灯饰 | 穹顶餐厅，爱丁堡，苏格兰 (© Chris Mitchell Photography/Getty Images) | [![披上璀璨灯饰](https://cdn.jsdelivr.net/gh/binguhd/binguhd-2026@main/bing-320-zh-CN-2026/20261223_320_zh-CN.jpg)](https://www.bing.com/th?id=OHR.EdinburghHoliday_ZH-CN6209444620_UHD.jpg) |
 | 2026-12-22 | 最长之夜的金色光芒 | 七孔桥，昆明湖，颐和园，北京，中国 (© bingdian/Getty Images) | [![最长之夜的金色光芒](https://cdn.jsdelivr.net/gh/binguhd/binguhd-2026@main/bing-320-zh-CN-2026/20261222_320_zh-CN.jpg)](https://www.bing.com/th?id=OHR.KunmingSolstice_ZH-CN2654615633_UHD.jpg) |
 | 2026-12-21 | 班夫的美景 | 梦莲湖，班夫国家公园，加拿大 (© sara_winter/Getty Images) | [![班夫的美景](https://cdn.jsdelivr.net/gh/binguhd/binguhd-2026@main/bing-320-zh-CN-2026/20261221_320_zh-CN.jpg)](https://www.bing.com/th?id=OHR.BNPsunrise_ZH-CN2905271043_UHD.jpg) |
