@@ -1,9 +1,10 @@
 # Sfondo giornaliero di Bing - UHD - it-IT - 2026
 
-> Ultimo aggiornamento：2026-12-24 04:09:14 UTC
+> Ultimo aggiornamento：2026-12-25 03:54:22 UTC
 
 | Data | Titolo | Copyright | Miniatura |
 | :---: | :---: | :---: | :---: |
+| 2026-12-25 | Renne di Natale | Una renna in Lapponia, Finlandia (© Oliver Borchert/Shutterstock) | [![Renne di Natale](https://cdn.jsdelivr.net/gh/binguhd/binguhd-2026@main/bing-320-it-IT-2026/20261225_320_it-IT.jpg)](https://www.bing.com/th?id=OHR.LittleReindeer_IT-IT1546093310_UHD.jpg) |
 | 2026-12-24 | La magia del Natale | Sfere di neve in un mercatino di Natale, Salisburgo, Austria (© George Pachantouris/Getty Images) | [![La magia del Natale](https://cdn.jsdelivr.net/gh/binguhd/binguhd-2026@main/bing-320-it-IT-2026/20261224_320_it-IT.jpg)](https://www.bing.com/th?id=OHR.SantaStockings_IT-IT5704234745_UHD.jpg) |
 | 2026-12-23 | Il Natale è servito | Il ristorante The Dome a Edimburgo, Scozia (© Chris Mitchell Photography/Getty Images) | [![Il Natale è servito](https://cdn.jsdelivr.net/gh/binguhd/binguhd-2026@main/bing-320-it-IT-2026/20261223_320_it-IT.jpg)](https://www.bing.com/th?id=OHR.EdinburghHoliday_IT-IT4576199087_UHD.jpg) |
 | 2026-12-22 | Il faro che illumina le feste | Luci di Natale sul faro di Cape Neddick, York, Maine, USA (© DenisTangneyJr/Getty Images) | [![Il faro che illumina le feste](https://cdn.jsdelivr.net/gh/binguhd/binguhd-2026@main/bing-320-it-IT-2026/20261222_320_it-IT.jpg)](https://www.bing.com/th?id=OHR.HolidayNeddick_IT-IT6472449638_UHD.jpg) |
