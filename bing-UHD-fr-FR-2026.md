@@ -1,9 +1,10 @@
 # Fond d'écran quotidien Bing - UHD - fr-FR - 2026
 
-> Dernière mise à jour：2026-12-26 03:57:10 UTC
+> Dernière mise à jour：2026-12-27 03:27:10 UTC
 
 | Date | Titre | Droits d'auteur | Vignette |
 | :---: | :---: | :---: | :---: |
+| 2026-12-27 | Là où naissent les icebergs | Aurore boréale au-dessus d'Ilulissat, Groenland (© nevereverro/Getty Images) | [![Là où naissent les icebergs](https://cdn.jsdelivr.net/gh/binguhd/binguhd-2026@main/bing-320-fr-FR-2026/20261227_320_fr-FR.jpg)](https://www.bing.com/th?id=OHR.GreenlandAurora_FR-FR9806698129_UHD.jpg) |
 | 2026-12-26 | Bouffée d’air frais | Parc national du Peak District, Derbyshire, Angleterre (© Pete Rowbottom/Getty Images) | [![Bouffée d’air frais](https://cdn.jsdelivr.net/gh/binguhd/binguhd-2026@main/bing-320-fr-FR-2026/20261226_320_fr-FR.jpg)](https://www.bing.com/th?id=OHR.DerbyshireSnow_FR-FR9458472631_UHD.jpg) |
 | 2026-12-25 | Joyeuses fêtes ! | Rennes en Laponie, Finlande (© Oliver Borchert/Shutterstock) | [![Joyeuses fêtes !](https://cdn.jsdelivr.net/gh/binguhd/binguhd-2026@main/bing-320-fr-FR-2026/20261225_320_fr-FR.jpg)](https://www.bing.com/th?id=OHR.LittleReindeer_FR-FR8976128323_UHD.jpg) |
 | 2026-12-24 | La nuit la plus longue | Boules à neige sur un marché de Noël à Salzbourg, Autriche (© George Pachantouris/Getty Images) | [![La nuit la plus longue](https://cdn.jsdelivr.net/gh/binguhd/binguhd-2026@main/bing-320-fr-FR-2026/20261224_320_fr-FR.jpg)](https://www.bing.com/th?id=OHR.SantaStockings_FR-FR7903278032_UHD.jpg) |
