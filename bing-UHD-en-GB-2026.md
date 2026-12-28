@@ -1,9 +1,10 @@
 # Bing Daily Wallpaper - UHD - en-GB - 2026
 
-> Last updated：2026-12-27 03:25:15 UTC
+> Last updated：2026-12-28 03:53:47 UTC
 
 | Date | Title | Copyright | Thumbnail |
 | :---: | :---: | :---: | :---: |
+| 2026-12-29 | Carved in sandstone | Sas Bahu Temple, Gwalior Fort, Madhya Pradesh, India (© ImagesofIndia/Shutterstock) | [![Carved in sandstone](https://cdn.jsdelivr.net/gh/binguhd/binguhd-2026@main/bing-320-en-GB-2026/20261229_320_en-GB.jpg)](https://www.bing.com/th?id=OHR.GwaliorTemple_EN-GB9648954781_UHD.jpg) |
 | 2026-12-28 | Where icebergs are born | Aurora borealis over Ilulissat, Greenland (© nevereverro/Getty Images) | [![Where icebergs are born](https://cdn.jsdelivr.net/gh/binguhd/binguhd-2026@main/bing-320-en-GB-2026/20261228_320_en-GB.jpg)](https://www.bing.com/th?id=OHR.GreenlandAurora_EN-GB4085300570_UHD.jpg) |
 | 2026-12-27 | A breath of fresh air | Peak District National Park, Derbyshire (© Pete Rowbottom/Getty Images) | [![A breath of fresh air](https://cdn.jsdelivr.net/gh/binguhd/binguhd-2026@main/bing-320-en-GB-2026/20261227_320_en-GB.jpg)](https://www.bing.com/th?id=OHR.DerbyshireSnow_EN-GB3903921341_UHD.jpg) |
 | 2026-12-26 | Merry Christmas! | Reindeer in winter, Lapland, Finland (© Oliver Borchert/Shutterstock) | [![Merry Christmas!](https://cdn.jsdelivr.net/gh/binguhd/binguhd-2026@main/bing-320-en-GB-2026/20261226_320_en-GB.jpg)](https://www.bing.com/th?id=OHR.LittleReindeer_EN-GB3789558594_UHD.jpg) |
