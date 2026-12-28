@@ -1,9 +1,10 @@
 # Sfondo giornaliero di Bing - UHD - it-IT - 2026
 
-> Ultimo aggiornamento：2026-12-27 03:27:45 UTC
+> Ultimo aggiornamento：2026-12-28 03:56:05 UTC
 
 | Data | Titolo | Copyright | Miniatura |
 | :---: | :---: | :---: | :---: |
+| 2026-12-28 | Scolpito nella storia | Tempio di Sas Bahu, Forte di Gwalior, Madhya Pradesh, India (© ImagesofIndia/Shutterstock) | [![Scolpito nella storia](https://cdn.jsdelivr.net/gh/binguhd/binguhd-2026@main/bing-320-it-IT-2026/20261228_320_it-IT.jpg)](https://www.bing.com/th?id=OHR.GwaliorTemple_IT-IT2494893246_UHD.jpg) |
 | 2026-12-27 | Dove nascono gli iceberg | Aurora boreale su Ilulissat, Groenlandia (© nevereverro/Getty Images) | [![Dove nascono gli iceberg](https://cdn.jsdelivr.net/gh/binguhd/binguhd-2026@main/bing-320-it-IT-2026/20261227_320_it-IT.jpg)](https://www.bing.com/th?id=OHR.GreenlandAurora_IT-IT2165522838_UHD.jpg) |
 | 2026-12-26 | Una boccata d'aria fresca | Parco Nazionale del Peak District, Derbyshire, Inghilterra (© Pete Rowbottom/Getty Images) | [![Una boccata d'aria fresca](https://cdn.jsdelivr.net/gh/binguhd/binguhd-2026@main/bing-320-it-IT-2026/20261226_320_it-IT.jpg)](https://www.bing.com/th?id=OHR.DerbyshireSnow_IT-IT1629478012_UHD.jpg) |
 | 2026-12-25 | Renne di Natale | Una renna in Lapponia, Finlandia (© Oliver Borchert/Shutterstock) | [![Renne di Natale](https://cdn.jsdelivr.net/gh/binguhd/binguhd-2026@main/bing-320-it-IT-2026/20261225_320_it-IT.jpg)](https://www.bing.com/th?id=OHR.LittleReindeer_IT-IT1546093310_UHD.jpg) |
