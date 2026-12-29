@@ -1,9 +1,10 @@
 # Bing Daily Wallpaper - UHD - en-IN - 2026
 
-> Last updated：2026-12-28 03:54:20 UTC
+> Last updated：2026-12-29 05:18:09 UTC
 
 | Date | Title | Copyright | Thumbnail |
 | :---: | :---: | :---: | :---: |
+| 2026-12-29 | A taste of the Chocolate Hills | Chocolate Hills in Bohol, Philippines (© Maciej Rutkowski/Getty Images) | [![A taste of the Chocolate Hills](https://cdn.jsdelivr.net/gh/binguhd/binguhd-2026@main/bing-320-en-IN-2026/20261229_320_en-IN.jpg)](https://www.bing.com/th?id=OHR.BoholHills_EN-IN1450519575_UHD.jpg) |
 | 2026-12-28 | Carved in sandstone | Sas Bahu Temple, Gwalior Fort, Madhya Pradesh (© ImagesofIndia/Shutterstock) | [![Carved in sandstone](https://cdn.jsdelivr.net/gh/binguhd/binguhd-2026@main/bing-320-en-IN-2026/20261228_320_en-IN.jpg)](https://www.bing.com/th?id=OHR.GwaliorTemple_EN-IN4887273314_UHD.jpg) |
 | 2026-12-27 | Where icebergs are born | Aurora borealis over Ilulissat, Greenland (© nevereverro/Getty Images) | [![Where icebergs are born](https://cdn.jsdelivr.net/gh/binguhd/binguhd-2026@main/bing-320-en-IN-2026/20261227_320_en-IN.jpg)](https://www.bing.com/th?id=OHR.GreenlandAurora_EN-IN9711236545_UHD.jpg) |
 | 2026-12-26 | A breath of fresh air | Peak District National Park, Derbyshire, England (© Pete Rowbottom/Getty Images) | [![A breath of fresh air](https://cdn.jsdelivr.net/gh/binguhd/binguhd-2026@main/bing-320-en-IN-2026/20261226_320_en-IN.jpg)](https://www.bing.com/th?id=OHR.DerbyshireSnow_EN-IN5024579757_UHD.jpg) |
