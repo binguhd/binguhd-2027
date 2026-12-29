@@ -1,9 +1,10 @@
 # Bing-Tägliches Hintergrundbild - UHD - de-DE - 2026
 
-> Zuletzt aktualisiert：2026-12-28 03:52:45 UTC
+> Zuletzt aktualisiert：2026-12-29 05:16:22 UTC
 
 | Datum | Titel | Urheberrecht | Vorschaubild |
 | :---: | :---: | :---: | :---: |
+| 2026-12-29 | Hügel aus Schokolade | Die Chocolate Hills auf Bohol, Philippinen (© Maciej Rutkowski/Getty Images) | [![Hügel aus Schokolade](https://cdn.jsdelivr.net/gh/binguhd/binguhd-2026@main/bing-320-de-DE-2026/20261229_320_de-DE.jpg)](https://www.bing.com/th?id=OHR.BoholHills_DE-DE8844680409_UHD.jpg) |
 | 2026-12-28 | In Sandstein geschnitzt | Sas-Bahu-Tempel, Festung von Gwalior, Madhya Pradesh, Indien (© ImagesofIndia/Shutterstock) | [![In Sandstein geschnitzt](https://cdn.jsdelivr.net/gh/binguhd/binguhd-2026@main/bing-320-de-DE-2026/20261228_320_de-DE.jpg)](https://www.bing.com/th?id=OHR.GwaliorTemple_DE-DE9630445365_UHD.jpg) |
 | 2026-12-27 | Wo Eisberge entstehen | Nordlicht über Ilulissat, Grönland (© nevereverro/Getty Images) | [![Wo Eisberge entstehen](https://cdn.jsdelivr.net/gh/binguhd/binguhd-2026@main/bing-320-de-DE-2026/20261227_320_de-DE.jpg)](https://www.bing.com/th?id=OHR.GreenlandAurora_DE-DE0739311576_UHD.jpg) |
 | 2026-12-26 | Frische Winterluft | Peak-District-Nationalpark, Derbyshire, England (© Pete Rowbottom/Getty Images) | [![Frische Winterluft](https://cdn.jsdelivr.net/gh/binguhd/binguhd-2026@main/bing-320-de-DE-2026/20261226_320_de-DE.jpg)](https://www.bing.com/th?id=OHR.DerbyshireSnow_DE-DE0035073771_UHD.jpg) |
