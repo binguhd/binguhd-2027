@@ -1,9 +1,10 @@
 # Bing デイリー壁紙 - UHD - ja-JP - 2026
 
-> 最終更新：2026-12-28 03:56:40 UTC
+> 最終更新：2026-12-29 05:20:36 UTC
 
 | 日付 | タイトル | 著作権 | サムネイル |
 | :---: | :---: | :---: | :---: |
+| 2026-12-29 | 緑に包まれたチョコレートヒルズ | チョコレートヒルズ、ボホール島、フィリピン (© Maciej Rutkowski/Getty Images) | [![緑に包まれたチョコレートヒルズ](https://cdn.jsdelivr.net/gh/binguhd/binguhd-2026@main/bing-320-ja-JP-2026/20261229_320_ja-JP.jpg)](https://www.bing.com/th?id=OHR.BoholHills_JA-JP3251130810_UHD.jpg) |
 | 2026-12-28 | 砂岩に刻まれた芸術 | サース・バフー寺院、グワーリヤル城、マディヤ・プラデーシュ州、インド (© ImagesofIndia/Shutterstock) | [![砂岩に刻まれた芸術](https://cdn.jsdelivr.net/gh/binguhd/binguhd-2026@main/bing-320-ja-JP-2026/20261228_320_ja-JP.jpg)](https://www.bing.com/th?id=OHR.GwaliorTemple_JA-JP2910081555_UHD.jpg) |
 | 2026-12-27 | 巨大な氷山が生まれる場所 | イルリサット上空に広がるオーロラ、グリーンランド (© nevereverro/Getty Images) | [![巨大な氷山が生まれる場所](https://cdn.jsdelivr.net/gh/binguhd/binguhd-2026@main/bing-320-ja-JP-2026/20261227_320_ja-JP.jpg)](https://www.bing.com/th?id=OHR.GreenlandAurora_JA-JP2581286981_UHD.jpg) |
 | 2026-12-26 | 冬の澄んだ空気を感じて | ピーク・ディストリクト国立公園、ダービーシャー州、イングランド  (© Pete Rowbottom/Getty Images) | [![冬の澄んだ空気を感じて](https://cdn.jsdelivr.net/gh/binguhd/binguhd-2026@main/bing-320-ja-JP-2026/20261226_320_ja-JP.jpg)](https://www.bing.com/th?id=OHR.DerbyshireSnow_JA-JP2281790754_UHD.jpg) |
