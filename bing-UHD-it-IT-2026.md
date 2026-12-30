@@ -1,9 +1,10 @@
 # Sfondo giornaliero di Bing - UHD - it-IT - 2026
 
-> Ultimo aggiornamento：2026-12-29 05:20:00 UTC
+> Ultimo aggiornamento：2026-12-30 04:11:19 UTC
 
 | Data | Titolo | Copyright | Miniatura |
 | :---: | :---: | :---: | :---: |
+| 2026-12-30 | Una fortezza nel cielo | Castello di Rocca Calascio, Abruzzo, Italia (© Robert Harding/Adobe Stock) | [![Una fortezza nel cielo](https://cdn.jsdelivr.net/gh/binguhd/binguhd-2026@main/bing-320-it-IT-2026/20261230_320_it-IT.jpg)](https://www.bing.com/th?id=OHR.CastleCalascio_IT-IT3995748763_UHD.jpg) |
 | 2026-12-29 | Colline tutte da gustare | Colline di Cioccolato, isola di Bohol, Filippine (© Maciej Rutkowski/Getty Images) | [![Colline tutte da gustare](https://cdn.jsdelivr.net/gh/binguhd/binguhd-2026@main/bing-320-it-IT-2026/20261229_320_it-IT.jpg)](https://www.bing.com/th?id=OHR.BoholHills_IT-IT3768711478_UHD.jpg) |
 | 2026-12-28 | Scolpito nella storia | Tempio di Sas Bahu, Forte di Gwalior, Madhya Pradesh, India (© ImagesofIndia/Shutterstock) | [![Scolpito nella storia](https://cdn.jsdelivr.net/gh/binguhd/binguhd-2026@main/bing-320-it-IT-2026/20261228_320_it-IT.jpg)](https://www.bing.com/th?id=OHR.GwaliorTemple_IT-IT2494893246_UHD.jpg) |
 | 2026-12-27 | Dove nascono gli iceberg | Aurora boreale su Ilulissat, Groenlandia (© nevereverro/Getty Images) | [![Dove nascono gli iceberg](https://cdn.jsdelivr.net/gh/binguhd/binguhd-2026@main/bing-320-it-IT-2026/20261227_320_it-IT.jpg)](https://www.bing.com/th?id=OHR.GreenlandAurora_IT-IT2165522838_UHD.jpg) |
