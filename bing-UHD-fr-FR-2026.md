@@ -1,9 +1,10 @@
 # Fond d'écran quotidien Bing - UHD - fr-FR - 2026
 
-> Dernière mise à jour：2026-12-29 05:19:25 UTC
+> Dernière mise à jour：2026-12-30 04:10:25 UTC
 
 | Date | Titre | Droits d'auteur | Vignette |
 | :---: | :---: | :---: | :---: |
+| 2026-12-30 | Château dans les airs | Rocca Calascio, les Abruzzes, Italie (© Robert Harding/Adobe Stock) | [![Château dans les airs](https://cdn.jsdelivr.net/gh/binguhd/binguhd-2026@main/bing-320-fr-FR-2026/20261230_320_fr-FR.jpg)](https://www.bing.com/th?id=OHR.CastleCalascio_FR-FR2052296980_UHD.jpg) |
 | 2026-12-29 | Un nom savoureux | Chocolate Hills de Bohol, Philippines (© Maciej Rutkowski/Getty Images) | [![Un nom savoureux](https://cdn.jsdelivr.net/gh/binguhd/binguhd-2026@main/bing-320-fr-FR-2026/20261229_320_fr-FR.jpg)](https://www.bing.com/th?id=OHR.BoholHills_FR-FR6013746648_UHD.jpg) |
 | 2026-12-28 | Sculpté dans le grès | Temple de Sas Bahu, fort de Gwalior, Madhya Pradesh, Inde (© ImagesofIndia/Shutterstock) | [![Sculpté dans le grès](https://cdn.jsdelivr.net/gh/binguhd/binguhd-2026@main/bing-320-fr-FR-2026/20261228_320_fr-FR.jpg)](https://www.bing.com/th?id=OHR.GwaliorTemple_FR-FR1004458056_UHD.jpg) |
 | 2026-12-27 | Là où naissent les icebergs | Aurore boréale au-dessus d'Ilulissat, Groenland (© nevereverro/Getty Images) | [![Là où naissent les icebergs](https://cdn.jsdelivr.net/gh/binguhd/binguhd-2026@main/bing-320-fr-FR-2026/20261227_320_fr-FR.jpg)](https://www.bing.com/th?id=OHR.GreenlandAurora_FR-FR9806698129_UHD.jpg) |
