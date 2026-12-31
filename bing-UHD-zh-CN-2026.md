@@ -1,9 +1,10 @@
 # Bing 每日壁纸 - UHD - zh-CN - 2026
 
-> 最后更新：2026-12-30 04:12:48 UTC
+> 最后更新：2026-12-31 04:23:45 UTC
 
 | 日期 | 标题 | 版权 | 缩略图 |
 | :---: | :---: | :---: | :---: |
+| 2026-12-31 | 再见，2026！ | 跨年夜午夜的大本钟，伦敦，英格兰 (© oversnap/Getty Images) | [![再见，2026！](https://cdn.jsdelivr.net/gh/binguhd/binguhd-2026@main/bing-320-zh-CN-2026/20261231_320_zh-CN.jpg)](https://www.bing.com/th?id=OHR.LondonNYE_ZH-CN5407461757_UHD.jpg) |
 | 2026-12-30 | 云端堡垒 | 卡拉肖堡，阿布鲁佐大区，意大利 (© Robert Harding/Adobe Stock) | [![云端堡垒](https://cdn.jsdelivr.net/gh/binguhd/binguhd-2026@main/bing-320-zh-CN-2026/20261230_320_zh-CN.jpg)](https://www.bing.com/th?id=OHR.CastleCalascio_ZH-CN6979266451_UHD.jpg) |
 | 2026-12-29 | 初尝巧克力山 | 巧克力山，薄荷岛，菲律宾 (© Maciej Rutkowski/Getty Images) | [![初尝巧克力山](https://cdn.jsdelivr.net/gh/binguhd/binguhd-2026@main/bing-320-zh-CN-2026/20261229_320_zh-CN.jpg)](https://www.bing.com/th?id=OHR.BoholHills_ZH-CN4967737103_UHD.jpg) |
 | 2026-12-28 | 砂岩上的雕刻 | 萨斯巴胡神庙，瓜廖尔堡，中央邦，印度 (© ImagesofIndia/Shutterstock) | [![砂岩上的雕刻](https://cdn.jsdelivr.net/gh/binguhd/binguhd-2026@main/bing-320-zh-CN-2026/20261228_320_zh-CN.jpg)](https://www.bing.com/th?id=OHR.GwaliorTemple_ZH-CN4486212672_UHD.jpg) |
