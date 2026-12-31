@@ -1,9 +1,10 @@
 # Bing Daily Wallpaper - UHD - en-IN - 2026
 
-> Last updated：2026-12-30 04:09:13 UTC
+> Last updated：2026-12-31 04:20:49 UTC
 
 | Date | Title | Copyright | Thumbnail |
 | :---: | :---: | :---: | :---: |
+| 2026-12-31 | Goodbye 2026! | Big Ben at midnight on New Year's Eve, London, England (© oversnap/Getty Images) | [![Goodbye 2026!](https://cdn.jsdelivr.net/gh/binguhd/binguhd-2026@main/bing-320-en-IN-2026/20261231_320_en-IN.jpg)](https://www.bing.com/th?id=OHR.LondonNYE_EN-IN2867585790_UHD.jpg) |
 | 2026-12-30 | A fortress in the sky | Rocca Calascio castle, Abruzzo, Italy (© Robert Harding/Adobe Stock) | [![A fortress in the sky](https://cdn.jsdelivr.net/gh/binguhd/binguhd-2026@main/bing-320-en-IN-2026/20261230_320_en-IN.jpg)](https://www.bing.com/th?id=OHR.CastleCalascio_EN-IN1989606499_UHD.jpg) |
 | 2026-12-29 | A taste of the Chocolate Hills | Chocolate Hills in Bohol, Philippines (© Maciej Rutkowski/Getty Images) | [![A taste of the Chocolate Hills](https://cdn.jsdelivr.net/gh/binguhd/binguhd-2026@main/bing-320-en-IN-2026/20261229_320_en-IN.jpg)](https://www.bing.com/th?id=OHR.BoholHills_EN-IN1450519575_UHD.jpg) |
 | 2026-12-28 | Carved in sandstone | Sas Bahu Temple, Gwalior Fort, Madhya Pradesh (© ImagesofIndia/Shutterstock) | [![Carved in sandstone](https://cdn.jsdelivr.net/gh/binguhd/binguhd-2026@main/bing-320-en-IN-2026/20261228_320_en-IN.jpg)](https://www.bing.com/th?id=OHR.GwaliorTemple_EN-IN4887273314_UHD.jpg) |
