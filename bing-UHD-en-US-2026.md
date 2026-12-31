@@ -1,9 +1,10 @@
 # Bing Daily Wallpaper - UHD - en-US - 2026
 
-> Last updated：2026-12-30 04:09:50 UTC
+> Last updated：2026-12-31 04:21:24 UTC
 
 | Date | Title | Copyright | Thumbnail |
 | :---: | :---: | :---: | :---: |
+| 2026-12-31 | A fortress in the sky | Rocca Calascio castle, Abruzzo, Italy (© Robert Harding/Adobe Stock) | [![A fortress in the sky](https://cdn.jsdelivr.net/gh/binguhd/binguhd-2026@main/bing-320-en-US-2026/20261231_320_en-US.jpg)](https://www.bing.com/th?id=OHR.CastleCalascio_EN-US8069987053_UHD.jpg) |
 | 2026-12-30 | A taste of the Chocolate Hills | Chocolate Hills in Bohol, Philippines (© Maciej Rutkowski/Getty Images) | [![A taste of the Chocolate Hills](https://cdn.jsdelivr.net/gh/binguhd/binguhd-2026@main/bing-320-en-US-2026/20261230_320_en-US.jpg)](https://www.bing.com/th?id=OHR.BoholHills_EN-US7945485029_UHD.jpg) |
 | 2026-12-29 | Carved in sandstone | Sas Bahu Temple, Gwalior Fort, Madhya Pradesh, India (© ImagesofIndia/Shutterstock) | [![Carved in sandstone](https://cdn.jsdelivr.net/gh/binguhd/binguhd-2026@main/bing-320-en-US-2026/20261229_320_en-US.jpg)](https://www.bing.com/th?id=OHR.GwaliorTemple_EN-US3688152393_UHD.jpg) |
 | 2026-12-28 | Where icebergs are born | Aurora borealis over Ilulissat, Greenland (© nevereverro/Getty Images) | [![Where icebergs are born](https://cdn.jsdelivr.net/gh/binguhd/binguhd-2026@main/bing-320-en-US-2026/20261228_320_en-US.jpg)](https://www.bing.com/th?id=OHR.GreenlandAurora_EN-US2568210084_UHD.jpg) |
